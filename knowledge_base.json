@@ -1,0 +1,74 @@
+[
+  {
+    "id": "KB001",
+    "category": "Account Security",
+    "title": "Password Reset",
+    "content": "If a customer forgets their password, they can reset it by navigating to Settings, selecting Account, and choosing Reset Password. They must follow the instructions sent to their registered email address."
+  },
+  {
+    "id": "KB002",
+    "category": "Business Information",
+    "title": "Working Hours",
+    "content": "Customer support is available Monday to Friday, from 9 AM to 6 PM. Support is unavailable on weekends in this demonstration policy."
+  },
+  {
+    "id": "KB003",
+    "category": "Customer Support",
+    "title": "Contact Support",
+    "content": "Customers can contact the support team by emailing support@example.com. This is a placeholder email address for the demonstration project."
+  },
+  {
+    "id": "KB004",
+    "category": "Account Management",
+    "title": "Account Creation",
+    "content": "To create a new account, customers should select Sign Up, enter their required details, and verify their registered email address."
+  },
+  {
+    "id": "KB005",
+    "category": "Orders",
+    "title": "Refund Policy",
+    "content": "Customers can submit a refund request by navigating to Orders and selecting Refund Request. The request is subject to the applicable refund policy."
+  },
+  {
+    "id": "KB006",
+    "category": "Account Management",
+    "title": "Update Email Address",
+    "content": "Customers can change their registered email address by navigating to Settings, selecting Account, and choosing Update Email. Additional verification may be required."
+  },
+  {
+    "id": "KB007",
+    "category": "Billing",
+    "title": "Upgrade Subscription",
+    "content": "Customers can upgrade their subscription by navigating to Billing, selecting Upgrade Plan, and choosing an available subscription."
+  },
+  {
+    "id": "KB008",
+    "category": "Orders",
+    "title": "Order History",
+    "content": "Customers can view their previous purchases by navigating to Orders and selecting Order History."
+  },
+  {
+    "id": "KB009",
+    "category": "Account Security",
+    "title": "Two-Factor Authentication",
+    "content": "Customers who need assistance with two-factor authentication should navigate to Settings and Security and follow the account recovery instructions. Identity verification may be required."
+  },
+  {
+    "id": "KB010",
+    "category": "Billing",
+    "title": "Cancel Subscription",
+    "content": "Customers can request subscription cancellation by navigating to Billing and selecting Cancel Subscription. They should review the cancellation terms before confirming."
+  },
+  {
+    "id": "KB011",
+    "category": "Mobile Application",
+    "title": "Mobile App Availability",
+    "content": "The demonstration service provides a mobile application through the Google Play Store. Customers should verify the official application before installing it."
+  },
+  {
+    "id": "KB012",
+    "category": "Privacy",
+    "title": "Account Privacy",
+    "content": "Customers should never share their passwords, authentication codes, or sensitive account credentials with anyone, including customer support representatives."
+  }
+]
